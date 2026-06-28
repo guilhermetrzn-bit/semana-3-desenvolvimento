@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+}
+
+body{
+    background-color: black;
+    color: #fff;
+}
+
+.secao-sobre, .secao-projetos {
+    width: 80%;
+    max-width: 1100px;
+    margin: 70px auto;
+    display: flex;
+    flex-direction: column; 
+    text-align: center; 
+    margin-top: 40px; 
+    color: white; 
+}
+
+.titulo-sobre, .titulo-projetos {
+    font-size: 42px;
+    padding: 10px;
+    font-size: 2rem;
+    color: rgb(223, 241, 55); 
+    margin-bottom: 25px; 
+}
+
+.texto-sobre, .texto-projetos {
+    font-size: 20px;
+    text-align: justify;
+    font-size: 1.1rem;
+    max-width: 1200px; 
+    line-height: 1.8; 
+}
+
+.secao-contato{
+    width: 80%;
+    max-width: 1100px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.titulo-contato{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.texto-contato{
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.link-instagram{
+    color: rgb(223, 241, 55);
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: .2s;
+}
